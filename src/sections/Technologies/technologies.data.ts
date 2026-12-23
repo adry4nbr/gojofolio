@@ -45,6 +45,7 @@ import {
   SiVitest,
   SiReactivex,
   SiPrimeng,
+  SiFramer,
 } from "@icons-pack/react-simple-icons";
 
 export interface Tech {
@@ -113,6 +114,7 @@ export const techCategories: TechCategoryData[] = [
       { name: "PrimeNG", icon: SiPrimeng },
       { name: "Tailwind CSS", icon: SiTailwindcss },
       { name: "Vite", icon: SiVite },
+      { name: "Motion", icon: SiFramer },
       { name: "Bootstrap", icon: SiBootstrap },
       { name: "HTML5", icon: SiHtml5 },
       { name: "CSS3", icon: SiCss },

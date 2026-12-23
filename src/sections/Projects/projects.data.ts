@@ -9,6 +9,15 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    title: "alcir arte.crochê",
+    description:
+      "Landing page mobile-first para um ateliê de crochê real, com fio em SVG que acompanha a rolagem, animações com Motion e pedidos direto pelo WhatsApp.",
+    techs: ["Next.js", "TypeScript", "Motion"],
+    image: "/projects/AlcirCroche.png",
+    repoUrl: "https://github.com/adry4nbr/Atelie_Croche",
+    deployUrl: "https://alcir-artecroche.vercel.app",
+  },
+  {
     title: "Auth Benchmark",
     description:
       "Uma aplicação para benchmarkar com 3 Back-ends de linguagens diferentes e um unico Front-end, comparando desempenho e segurança.",

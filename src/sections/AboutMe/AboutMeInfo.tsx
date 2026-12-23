@@ -3,8 +3,8 @@ import { StatCard } from "./StatCard";
 
 const stats = [
   { value: "1+", label: "Ano de Experiência Prática" },
-  { value: "5+", label: "Projetos Concluídos" },
-  { value: "32+", label: "Tecnologias" },
+  { value: "6+", label: "Projetos Concluídos" },
+  { value: "46+", label: "Tecnologias" },
   { value: "8+", label: "Cursos de Tecnologia" },
 ];
 
